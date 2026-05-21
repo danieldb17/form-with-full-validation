@@ -1,0 +1,34 @@
+::before,::after{
+    box-sizing: border-box;
+    font: 200;
+}
+body{
+    background: scroll;
+    background-color: green;
+}
+
+.login-container{
+    display: flex;
+    flex-direction:column;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 25%;
+
+}
+
+.login-container,h2 {
+    text-align: center;
+    text-decoration: dotted;
+    margin-bottom: 10%;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+}
+
+
+
