@@ -1,7 +1,11 @@
-const name = document.querySelector('name')
-const email = document.querySelector('email')
-const phone = document.querySelector('phone')
-const password = document.querySelector('password')
+const name = document.querySelector('#name')
+const email = document.querySelector('#email')
+const phone = document.querySelector('#phone')
+const password = document.querySelector('#password')
+const form = document.querySelector('.interactive-form')
+
+form.addEventListener('submit', function(event){
+    event.preventDefault()
 
 if(name.value === '' || name.value == 'null'){
     alert('Please enter your name')
@@ -28,4 +32,6 @@ if(password.value.length < 8){alert('Password must be at least 8 characters')}
 if(!/[A-Z]/.test(password.value)){alert('Password must contain at least one uppercase letter')}
 if(!/[a-z]/.test(password.value)){alert('Password must contain at least one lowercase letter')}
 if(!/\d/.test(password.value)){alert('Password must contain at least one digit')}
-if(!/[!@#$%^&*(),.?":{}|<>]/.test(password.value)){alert('Password must contain at least one special character')}           
+if(!/[!@#$%^&*(),.?":{}|<>]/.test(password.value)){alert('Password must contain at least one special character')}    
+
+})

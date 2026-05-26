@@ -18,16 +18,29 @@ body{
 
 }
 
-.login-container,h2 {
-    text-align: center;
-    text-decoration: dotted;
-    margin-bottom: 10%;
-}
 form{
     display: flex;
     flex-direction: column;
     gap: 4px;
     padding: 10px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.login-button{
+    padding : 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    gap: 10px;
+    margin-top: 10px;
 }
 
 
